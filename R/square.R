@@ -4,3 +4,4 @@ square <- function(x) {
   return(x^2) # square the input and return it
 }
 
+# run document() and any function thas has @export will be added to NAMESPACE
